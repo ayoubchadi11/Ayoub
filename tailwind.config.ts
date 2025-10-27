@@ -84,10 +84,45 @@ export default {
             height: "0",
           },
         },
+        "dance": {
+          "0%, 100%": {
+            transform: "translateY(0) rotate(0deg)",
+          },
+          "25%": {
+            transform: "translateY(-20px) rotate(-5deg)",
+          },
+          "50%": {
+            transform: "translateY(0) rotate(5deg)",
+          },
+          "75%": {
+            transform: "translateY(-10px) rotate(-3deg)",
+          },
+        },
+        "fadeIn": {
+          from: {
+            opacity: "0",
+          },
+          to: {
+            opacity: "1",
+          },
+        },
+        "slideUp": {
+          from: {
+            opacity: "0",
+            transform: "translateY(20px)",
+          },
+          to: {
+            opacity: "1",
+            transform: "translateY(0)",
+          },
+        },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
+        "dance": "dance 1.5s ease-in-out infinite",
+        "fadeIn": "fadeIn 0.3s ease-out",
+        "slideUp": "slideUp 0.3s ease-out",
       },
     },
   },
